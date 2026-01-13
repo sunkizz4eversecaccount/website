@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>Perfume Store</title>
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="style.css">
+
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Petit+Formal+Script&display=swap" rel="stylesheet">
+</head>
+<div id="popup" class="popup">
+  <div class="popup-box">
+    <p id="popup-text"></p>
+    <button onclick="tutupPopup()">OK</button>
+  </div>
+</div>
+<body>
+
+  <header class="header">
+    <h1>Perfume Store</h1>
+    <nav>
+      <a href="#">Home</a>
+      <a href="#">Produk</a>
+      <a href="#">Kontak</a>
+    </nav>
+  </header>
+
+  <main>
+    <h2>Selamat Datang di Perfume Store</h2>
+    <p>Temukan aroma favoritmu hari ini 🌸</p>
+
+    <!-- BAGIAN PRODUK (INI YANG BIKIN KEJEJER) -->
+    <<section class="products">
+
+  <div class="card">
+    <h3>Parfum Vanilla Bliss</h3>
+    <p>Harga: Rp 250.000</p>
+    <button onclick="beliProduk('Vanilla Bliss')">Beli</button>
+  </div>
+
+  <div class="card">
+    <h3>Parfum Ocean Fresh</h3>
+    <p>Harga: Rp 280.000</p>
+    <button onclick="beliProduk('Ocean Fresh')">Beli</button>
+  </div>
+
+  <div class="card">
+    <h3>Parfum Rose Elegance</h3>
+    <p>Harga: Rp 300.000</p>
+    <button onclick="beliProduk('Rose Elegance')">Beli</button>
+  </div>
+
+</section>
+
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
